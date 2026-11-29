@@ -1,13 +1,13 @@
 {
- "checked_at": "2026-11-28T18:38:33Z",
+ "checked_at": "2026-11-29T00:02:04Z",
  "monitors": {
   "website": {
    "name": "Website",
    "state": "up",
-   "response_ms": 154,
+   "response_ms": 136,
    "detail": "HTTP 200",
    "fails": 0,
-   "last_checked": "2026-11-28T18:38:33Z",
+   "last_checked": "2026-11-29T00:02:04Z",
    "note": "",
    "alerting": false,
    "since": "2026-11-17T20:21:11Z"
@@ -15,10 +15,10 @@
   "quiz": {
    "name": "Lead quiz",
    "state": "up",
-   "response_ms": 78,
+   "response_ms": 82,
    "detail": "HTTP 200",
    "fails": 0,
-   "last_checked": "2026-11-28T18:38:33Z",
+   "last_checked": "2026-11-29T00:02:04Z",
    "note": "",
    "alerting": false,
    "since": "2026-11-17T20:21:11Z"
@@ -26,10 +26,10 @@
   "crm-site": {
    "name": "CRM (sign-in page)",
    "state": "up",
-   "response_ms": 94,
+   "response_ms": 90,
    "detail": "HTTP 200",
    "fails": 0,
-   "last_checked": "2026-11-28T18:38:33Z",
+   "last_checked": "2026-11-29T00:02:04Z",
    "note": "",
    "alerting": false,
    "since": "2026-11-17T20:21:11Z"
@@ -37,10 +37,10 @@
   "crm-db": {
    "name": "CRM database",
    "state": "up",
-   "response_ms": 797,
+   "response_ms": 616,
    "detail": "HTTP 200",
    "fails": 0,
-   "last_checked": "2026-11-28T18:38:33Z",
+   "last_checked": "2026-11-29T00:02:04Z",
    "note": "",
    "alerting": false,
    "since": "2026-11-17T20:21:11Z"
@@ -48,10 +48,10 @@
   "demo": {
    "name": "Demo store",
    "state": "up",
-   "response_ms": 1162,
+   "response_ms": 922,
    "detail": "HTTP 401",
    "fails": 0,
-   "last_checked": "2026-11-28T18:38:33Z",
+   "last_checked": "2026-11-29T00:02:04Z",
    "note": "password-protected, so 401 counts as up",
    "alerting": false,
    "since": "2026-11-17T20:21:11Z"
@@ -61,8 +61,8 @@
    "state": "down",
    "response_ms": null,
    "detail": "URLError",
-   "fails": 34,
-   "last_checked": "2026-11-28T18:38:33Z",
+   "fails": 35,
+   "last_checked": "2026-11-29T00:02:04Z",
    "note": "",
    "alerting": true,
    "since": "2026-11-18T02:30:39Z"
