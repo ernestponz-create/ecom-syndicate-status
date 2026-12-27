@@ -1,13 +1,13 @@
 {
- "checked_at": "2026-12-26T20:41:50Z",
+ "checked_at": "2026-12-27T00:05:59Z",
  "monitors": {
   "website": {
    "name": "Website",
    "state": "up",
-   "response_ms": 145,
+   "response_ms": 56,
    "detail": "HTTP 200",
    "fails": 0,
-   "last_checked": "2026-12-26T20:41:50Z",
+   "last_checked": "2026-12-27T00:05:59Z",
    "note": "",
    "alerting": false,
    "since": "2026-11-17T20:21:11Z"
@@ -15,10 +15,10 @@
   "quiz": {
    "name": "Lead quiz",
    "state": "up",
-   "response_ms": 85,
+   "response_ms": 70,
    "detail": "HTTP 200",
    "fails": 0,
-   "last_checked": "2026-12-26T20:41:50Z",
+   "last_checked": "2026-12-27T00:05:59Z",
    "note": "",
    "alerting": false,
    "since": "2026-11-17T20:21:11Z"
@@ -26,10 +26,10 @@
   "crm-site": {
    "name": "CRM (sign-in page)",
    "state": "up",
-   "response_ms": 106,
+   "response_ms": 44,
    "detail": "HTTP 200",
    "fails": 0,
-   "last_checked": "2026-12-26T20:41:50Z",
+   "last_checked": "2026-12-27T00:05:59Z",
    "note": "",
    "alerting": false,
    "since": "2026-11-17T20:21:11Z"
@@ -37,10 +37,10 @@
   "crm-db": {
    "name": "CRM database",
    "state": "up",
-   "response_ms": 117,
+   "response_ms": 84,
    "detail": "HTTP 200",
    "fails": 0,
-   "last_checked": "2026-12-26T20:41:50Z",
+   "last_checked": "2026-12-27T00:05:59Z",
    "note": "",
    "alerting": false,
    "since": "2026-11-17T20:21:11Z"
@@ -48,10 +48,10 @@
   "demo": {
    "name": "Demo store",
    "state": "up",
-   "response_ms": 923,
+   "response_ms": 772,
    "detail": "HTTP 401",
    "fails": 0,
-   "last_checked": "2026-12-26T20:41:50Z",
+   "last_checked": "2026-12-27T00:05:59Z",
    "note": "password-protected, so 401 counts as up",
    "alerting": false,
    "since": "2026-11-17T20:21:11Z"
@@ -59,10 +59,10 @@
   "local-ai": {
    "name": "Local AI server",
    "state": "up",
-   "response_ms": 8461,
+   "response_ms": 1510,
    "detail": "HTTP 200",
    "fails": 0,
-   "last_checked": "2026-12-26T20:41:50Z",
+   "last_checked": "2026-12-27T00:05:59Z",
    "note": "",
    "alerting": false,
    "since": "2026-12-26T11:32:37Z"
@@ -81,10 +81,10 @@
   "sign": {
    "name": "E-sign (DocuSeal)",
    "state": "up",
-   "response_ms": 98,
+   "response_ms": 85,
    "detail": "HTTP 200",
    "fails": 0,
-   "last_checked": "2026-12-26T20:41:50Z",
+   "last_checked": "2026-12-27T00:05:59Z",
    "note": "",
    "alerting": false,
    "since": "2026-12-03T21:11:08Z"
