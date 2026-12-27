@@ -1,13 +1,13 @@
 {
- "checked_at": "2026-12-27T12:06:50Z",
+ "checked_at": "2026-12-27T18:02:36Z",
  "monitors": {
   "website": {
    "name": "Website",
    "state": "up",
-   "response_ms": 254,
+   "response_ms": 140,
    "detail": "HTTP 200",
    "fails": 0,
-   "last_checked": "2026-12-27T12:06:50Z",
+   "last_checked": "2026-12-27T18:02:36Z",
    "note": "",
    "alerting": false,
    "since": "2026-11-17T20:21:11Z"
@@ -15,10 +15,10 @@
   "quiz": {
    "name": "Lead quiz",
    "state": "up",
-   "response_ms": 65,
+   "response_ms": 200,
    "detail": "HTTP 200",
    "fails": 0,
-   "last_checked": "2026-12-27T12:06:50Z",
+   "last_checked": "2026-12-27T18:02:36Z",
    "note": "",
    "alerting": false,
    "since": "2026-11-17T20:21:11Z"
@@ -26,10 +26,10 @@
   "crm-site": {
    "name": "CRM (sign-in page)",
    "state": "up",
-   "response_ms": 67,
+   "response_ms": 127,
    "detail": "HTTP 200",
    "fails": 0,
-   "last_checked": "2026-12-27T12:06:50Z",
+   "last_checked": "2026-12-27T18:02:36Z",
    "note": "",
    "alerting": false,
    "since": "2026-11-17T20:21:11Z"
@@ -37,10 +37,10 @@
   "crm-db": {
    "name": "CRM database",
    "state": "up",
-   "response_ms": 86,
+   "response_ms": 495,
    "detail": "HTTP 200",
    "fails": 0,
-   "last_checked": "2026-12-27T12:06:50Z",
+   "last_checked": "2026-12-27T18:02:36Z",
    "note": "",
    "alerting": false,
    "since": "2026-11-17T20:21:11Z"
@@ -48,24 +48,24 @@
   "demo": {
    "name": "Demo store",
    "state": "up",
-   "response_ms": 782,
+   "response_ms": 828,
    "detail": "HTTP 401",
    "fails": 0,
-   "last_checked": "2026-12-27T12:06:50Z",
+   "last_checked": "2026-12-27T18:02:36Z",
    "note": "password-protected, so 401 counts as up",
    "alerting": false,
    "since": "2026-11-17T20:21:11Z"
   },
   "local-ai": {
    "name": "Local AI server",
-   "state": "down",
-   "response_ms": null,
-   "detail": "URLError",
-   "fails": 2,
-   "last_checked": "2026-12-27T12:06:50Z",
+   "state": "up",
+   "response_ms": 1648,
+   "detail": "HTTP 200",
+   "fails": 0,
+   "last_checked": "2026-12-27T18:02:36Z",
    "note": "",
-   "alerting": true,
-   "since": "2026-12-27T05:39:54Z"
+   "alerting": false,
+   "since": "2026-12-27T18:02:36Z"
   },
   "n8n": {
    "name": "Automation server (n8n)",
@@ -81,10 +81,10 @@
   "sign": {
    "name": "E-sign (DocuSeal)",
    "state": "up",
-   "response_ms": 82,
+   "response_ms": 287,
    "detail": "HTTP 200",
    "fails": 0,
-   "last_checked": "2026-12-27T12:06:50Z",
+   "last_checked": "2026-12-27T18:02:36Z",
    "note": "",
    "alerting": false,
    "since": "2026-12-03T21:11:08Z"
